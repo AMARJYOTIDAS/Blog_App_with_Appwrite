@@ -38,7 +38,7 @@ const Header = () => {
     },
   ];
   return (
-    <header className="py-3 bg-gray-700 shadow-2xs shadow-gray-900">
+    <header className="py-3 bg-gray-600 shadow-2xs shadow-gray-800">
       <Container>
         <nav className="flex">
           <div className="mr-4">
