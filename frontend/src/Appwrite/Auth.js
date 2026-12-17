@@ -14,6 +14,7 @@ export class AuthService {
   }
 
   async createAccount({ email, password, name }) {
+    // eslint-disable-next-line no-useless-catch
     try {
       const userAccount = await this.account.create(
         ID.unique(),
@@ -32,6 +33,7 @@ export class AuthService {
     }
   }
   async login({ email, password }) {
+    // eslint-disable-next-line no-useless-catch
     try {
       return await this.account.createEmailPasswordSession(email, password);
     } catch (error) {
